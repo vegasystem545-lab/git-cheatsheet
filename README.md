@@ -25,3 +25,7 @@ Y un tip extra: si alguna vez querés que Git no use el visor y muestre todo de 
 1 git --no-pager diff
 
 
+| `git diff` | Muestra cambios pendientes (antes del add) |
+| `git restore <archivo>` | Descarta cambios no commiteados |
+| `git log --oneline` | Historial resumido, una línea por commit |
+| `git --no-pager diff` | Muestra el diff sin abrir el visor |
