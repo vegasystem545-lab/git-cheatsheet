@@ -1,2 +1,22 @@
 # Git Cheatsheet
 
+Proyecto personal para registrar comandos y flujos de Git mientras practico en la terminal.
+
+## Comandos básicos aprendidos
+
+| Comando | Para qué sirve |
+|---|---|
+| `git init` | Inicializa un repositorio Git en la carpeta actual |
+| `git status` | Muestra el estado de los archivos |
+| `git add archivo` | Prepara un archivo para hacer commit |
+| `git commit -m "mensaje"` | Registra cambios en el historial |
+| `git log --oneline` | Muestra el historial en formato resumido |
+
+## Flujo básico
+
+1. Crear o modificar archivos.
+2. Revisar estado con `git status`.
+3. Preparar cambios con `git add`.
+4. Confirmar cambios con `git commit`.
+5. Revisar historial con `git log`.
+
