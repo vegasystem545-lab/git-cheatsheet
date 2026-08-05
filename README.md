@@ -20,3 +20,8 @@ Proyecto personal para registrar comandos y flujos de Git mientras practico en l
 4. Confirmar cambios con `git commit`.
 5. Revisar historial con `git log`.
 
+| `git diff` | Muestra los cambios que aún no preparaste con `git add` |
+Y un tip extra: si alguna vez querés que Git no use el visor y muestre todo de una, podés escribir:
+1 git --no-pager diff
+
+
