@@ -29,3 +29,12 @@ Y un tip extra: si alguna vez querés que Git no use el visor y muestre todo de 
 | `git restore <archivo>` | Descarta cambios no commiteados |
 | `git log --oneline` | Historial resumido, una línea por commit |
 | `git --no-pager diff` | Muestra el diff sin abrir el visor |
+
+| `git add .` | Prepara todos los cambios (revisar status antes) |
+| `git commit -a -m "..."` | add + commit en un paso (solo archivos rastreados) |
+
+## Convenciones de nombres
+
+- `README.md` va en mayúsculas por convención universal.
+- Otros nombres especiales: `LICENSE`, `Makefile`, `Dockerfile`.
+- Mis archivos y carpetas propios: siempre minúsculas.
